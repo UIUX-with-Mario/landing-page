@@ -19,17 +19,35 @@ header {
 .nav-links a {
   color: #c7c9cb;
   text-decoration: none; 
+  grid-template-columns: 1fr auto 1fr; /* Keeps links centered, button right */
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #000000;
+}
+
+/* This targets the container of your links */
+.nav-links {
+  display: flex; 
+  gap: 80px; /* Adjust this number to add more or less space */
+}
+
+/* This makes the links look like navigation items */
+.nav-links a {
+  color: #c7c9cb;
+  text-decoration: none; /* Removes the underline */
   font-size: 16px;
   transition: color 0.3s;
 }
 
 .nav-links a:hover {
   color: #ffffff; 
+  color: #ffffff; /* Glow effect when you hover */
 }
 
 #primary {
   justify-self: end;
   
+  /* ... your other button styles ... */
 }
 nav{
     gap: 30px
