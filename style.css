@@ -9,7 +9,6 @@ header {
   grid-template-columns: 1fr auto 1fr; 
   align-items: center;
   padding: 15px 30px;
-  background-color: #000000;
 }
 
 .nav-links {
@@ -76,4 +75,7 @@ p{
 }
 .class{
     color: azure;
+}
+
+
 }
